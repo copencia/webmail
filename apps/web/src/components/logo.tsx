@@ -1,6 +1,6 @@
 import { useId } from "react";
 
-/** App brand mark: orange tile with the Proton-style folded-flap envelope. */
+/** App brand mark: teal tile with the Proton-style folded-flap envelope. */
 export function Logo({ className }: { className?: string }) {
   const id = useId();
   const bg = `${id}-bg`;
@@ -9,13 +9,13 @@ export function Logo({ className }: { className?: string }) {
       viewBox="0 0 512 512"
       className={className}
       role="img"
-      aria-label="cfmail"
+      aria-label="Copencia Mail"
       xmlns="http://www.w3.org/2000/svg"
     >
       <defs>
         <linearGradient id={bg} x1="256" y1="0" x2="256" y2="512" gradientUnits="userSpaceOnUse">
-          <stop offset="0" stopColor="#fb923c" />
-          <stop offset="1" stopColor="#f97316" />
+          <stop offset="0" stopColor="#0B6B6B" />
+          <stop offset="1" stopColor="#0A3440" />
         </linearGradient>
       </defs>
       <rect width="512" height="512" rx="112" fill={`url(#${bg})`} />

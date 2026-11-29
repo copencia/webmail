@@ -1,7 +1,7 @@
 {
-  "name": "cfmail",
-  "short_name": "cfmail",
-  "description": "Self-hosted mail on Cloudflare",
+  "name": "Copencia Mail",
+  "short_name": "Copencia Mail",
+  "description": "Copencia webmail",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
@@ -12,7 +12,7 @@
     }
   ],
   "background_color": "#0a0a0a",
-  "theme_color": "#f97316",
+  "theme_color": "#0B6B6B",
   "icons": [
     {
       "src": "/pwa-192.png",
