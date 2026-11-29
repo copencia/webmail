@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "cfmail",
+  "name": "copencia-webmail",
   "main": "src/index.ts",
   "compatibility_date": "2026-06-23",
   "compatibility_flags": ["nodejs_compat"],
@@ -31,15 +31,15 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "cfmail",
-      "database_id": "2d535672-f246-47d8-ba54-ad19d272eb29",
+      "database_name": "copencia-webmail",
+      "database_id": "78b4a4f1-cfcc-4d00-bdbe-f63f021054bc",
       "migrations_dir": "../../packages/db/drizzle"
     }
   ],
   "r2_buckets": [
     {
       "binding": "BLOBS",
-      "bucket_name": "cfmail-blobs"
+      "bucket_name": "copencia-webmail-blobs"
     }
   ],
   "ai": {
