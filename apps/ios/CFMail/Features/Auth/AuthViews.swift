@@ -12,7 +12,7 @@ struct ServerSetupView: View {
     var body: some View {
         AuthScaffold(
             title: "Connect to your instance",
-            subtitle: "cfmail runs on your own Cloudflare Worker. Enter the address you use in the browser."
+            subtitle: "Enter the address of your Copencia Mail server."
         ) {
             VStack(alignment: .leading, spacing: 16) {
                 TextField("mail.example.com", text: $address)
@@ -129,7 +129,7 @@ struct SignInView: View {
                 }
                 .font(.footnote)
 
-                Text("cfmail has no open sign-up: accounts come from an admin or an invite link.")
+                Text("Copencia Mail has no open sign-up: accounts come from an admin or an invite link.")
                     .font(.caption)
                     .foregroundStyle(.tertiary)
                     .fixedSize(horizontal: false, vertical: true)
